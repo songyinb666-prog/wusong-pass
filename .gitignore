@@ -1,0 +1,11 @@
+.godot/
+*.exe
+*.pck
+*.avi
+*.mp4
+*.zip
+*.log
+*.sav
+*.bak
+.DS_Store
+Thumbs.db
